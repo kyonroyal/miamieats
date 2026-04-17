@@ -104,9 +104,10 @@ const DishShowcase: React.FC<{ accentColor: string }> = ({ accentColor }) => {
       style={{
         background: "#0f0f0f",
         display: "flex",
+        flexDirection: "row",
         alignItems: "center",
         justifyContent: "center",
-        gap: 80,
+        gap: 60,
       }}
     >
       {dishes.map((dish, i) => {
@@ -125,17 +126,19 @@ const DishShowcase: React.FC<{ accentColor: string }> = ({ accentColor }) => {
               display: "flex",
               flexDirection: "column",
               alignItems: "center",
-              gap: 16,
+              justifyContent: "center",
+              gap: 20,
               opacity: cardOpacity,
               transform: `translateY(${cardY}px)`,
               background: "#1a1a1a",
               borderRadius: 24,
-              padding: "40px 50px",
+              width: 380,
+              height: 300,
               border: `2px solid ${accentColor}44`,
               boxShadow: `0 0 40px ${accentColor}22`,
             }}
           >
-            <span style={{ fontSize: 96 }}>{dish.emoji}</span>
+            <span style={{ fontSize: 80, lineHeight: 1 }}>{dish.emoji}</span>
             <span
               style={{
                 color: "#fff",
